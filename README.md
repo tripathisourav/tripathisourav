@@ -6,12 +6,12 @@ Final-year IT student building AI agents, Kubernetes-based infrastructure, and p
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sourabh-tripathi-088124305/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sourabh12abh@gmail.com)
-
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Souravtripathi_)
 ---
 
 ## About
 
-- B.Tech in Artificial Intellegence and Data Science, Madhav Institute of Technology and Science, Gwalior — Expected 2027, CGPA 9.45/10
+- B.Tech in Artificial Intellegence and Data Science, Madhav Institute of Technology and Science, Gwalior — Expected 2027, CGPA 7.5/10
 - Build full-stack, cloud-native, AI-powered applications end to end — architecture through deployment
 - Working with Kubernetes, Docker, and microservices; designing for AWS
 - Focused on AI agent workflows: LangChain, LangGraph, RAG pipelines
